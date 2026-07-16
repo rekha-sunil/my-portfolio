@@ -11,7 +11,7 @@ const projectData = [
     name: "CarbonTrack",
     link: "https://carbon-track-ruddy.vercel.app/",
     description: "Web app to track daily carbon footprint with interactive dashboard and gamified insights.",
-    tech: "React.js, TailwindCSS, MockAPI, EmailJS, Chart.js"
+    tech: "React.js, TailwindCSS, MockAPI, EmailJS, Chart.js" 
   },
   {
     name: "CuraLink Healthcare Recommendation & Q&A Web App ",
