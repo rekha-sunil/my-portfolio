@@ -14,6 +14,12 @@ const projectData = [
     tech: "React.js, TailwindCSS, MockAPI, EmailJS, Chart.js"
   },
   {
+    name: "CuraLink Healthcare Recommendation & Q&A Web App ",
+    link: "https://curalink-hackathon.vercel.app/",
+    description: "A web-based solution connecting patients with personalized healthcare recommendations and expert Q&A support for better decision-making.",
+    tech: "React.js, TailwindCSS, MockAPI, EmailJS, Chart.js"
+  },
+  {
     name: "Water Quality Analysis",
     link: "#",
     description: "Machine Learning project to predict water quality parameters with 90% accuracy.",
