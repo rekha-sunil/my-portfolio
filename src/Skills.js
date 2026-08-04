@@ -4,7 +4,7 @@ const skills = {
   Frontend: ["HTML", "CSS (Bootstrap, Ant Design, TailwindCSS)", "JavaScript", "React.js"],
   Backend: ["Node.js", "Python", "Machine Learning"],
   Databases: ["Postgres", "SQL", "MongoDB"],
-  IDEs: ["VS Code", "PyCharm", "Jupyter Notebook"],
+  IDEs: ["VS Code", "PyCharm", "Jupyter Notebook","Git","Github"],
   SoftSkills: ["Problem-solving", "Teamwork", "Communication", "Adaptability"]
 };
 
